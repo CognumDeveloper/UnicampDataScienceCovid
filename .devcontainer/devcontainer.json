@@ -1,0 +1,20 @@
+{
+  "name": "Trabalho APL DS1",
+  "dockerComposeFile": [
+    "../docker-compose.yml"
+  ],
+  "service": "trab_apl_ds1",
+  "workspaceFolder": "/app",
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "ms-python.python",
+        "ms-python.vscode-pylance"
+      ]
+    }
+  },
+  "forwardPorts": [
+    8501
+  ],
+  "shutdownAction": "stopCompose"
+}

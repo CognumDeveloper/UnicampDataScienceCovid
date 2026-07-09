@@ -1,0 +1,7 @@
+streamlit
+pandas
+plotly
+matplotlib
+snowflake-connector-python
+snowflake-snowpark-python
+toml

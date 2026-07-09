@@ -1,0 +1,15 @@
+services:
+  trab_apl_ds1:
+    build: .
+    image: trab_apl_ds1
+    container_name: trab_apl_ds1
+    working_dir: /app
+    # Monta a pasta da aula no container: editar no host reflete na hora
+    volumes:
+      - .:/app
+    ports:
+      - "8501:8501"
+    # Permite shell interativo (docker compose run trabalho1)
+    stdin_open: true
+    tty: true
+    command: bash
